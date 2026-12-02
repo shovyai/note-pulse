@@ -220,6 +220,10 @@ To release, run `npm version <patch|minor|major>` (updates `manifest.json` and `
 
 ## Changelog
 
+### 2.3.2
+
+- Updated the author profile link in the plugin manifest to its current GitHub address.
+
 ### 2.3.1
 
 - Resizing a card by its corner is smoother: the card follows the pointer and is gently pulled toward the target cell, so it no longer springs back to its old size when you let go before half a cell. The dashed box and the size badge show the target size. The corner handle is bigger (20 px to 28 px).
@@ -499,6 +503,10 @@ views:
 - 插件只在本地读取笔记，不联网，不收集任何数据。
 
 ### 更新日志
+
+**2.3.2**
+
+- 更新插件清单里的作者主页链接，修复社区审核报告的链接不可访问警告。
 
 **2.3.1**
 
